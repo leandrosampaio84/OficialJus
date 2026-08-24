@@ -1,0 +1,6 @@
+{
+  "name": "OficialJus - Gestão de Mandados e Diligências",
+  "description": "Sistema profissional de gestão, controle de prazos, distribuição, diligências e certidões para Oficiais de Justiça.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
